@@ -1,0 +1,23 @@
+/* Kirish animatsiyasi. Faqat <html class="intro"> bo'lganda ko'rinadi. */
+#intro { display:none; }
+html.intro { overflow:hidden; }
+html.intro #brand { opacity:0; }
+html.intro #intro {
+  display:grid; place-items:center; position:fixed; inset:0; z-index:100; cursor:pointer;
+  -webkit-tap-highlight-color:transparent; user-select:none;
+  /* Zaxira: intro.js yuklanmasa ham sayt yopiq qolib ketmaydi */
+  animation:i-failsafe .4s 8s forwards;
+}
+@keyframes i-failsafe { to { opacity:0; visibility:hidden; } }
+#intro::before { content:""; position:absolute; inset:0; background:#070707; }
+#intro.leaving { pointer-events:none; }
+.i-glow {
+  position:absolute; width:min(130vmin,760px); aspect-ratio:1; border-radius:50%; opacity:0;
+  background:radial-gradient(closest-side, rgb(243 192 47 / .2), rgb(243 192 47 / .06) 55%, transparent);
+}
+.i-stage { position:relative; display:grid; justify-items:center; gap:26px; }
+.i-mark { width:min(60vw,240px); aspect-ratio:120/104; overflow:visible; will-change:transform; }
+.i-iris { fill:#f3c02f; transform:translateY(34px); }
+.i-lines path { fill:none; stroke:#f3c02f; stroke-width:3; stroke-dasharray:1 1; stroke-dashoffset:1; }
+.i-word { display:flex; font:600 clamp(26px,7vw,34px)/1.2 system-ui,sans-serif; letter-spacing:.34em; margin-right:-.34em; color:#f6efdd; }
+.i-word span { opacity:0; }

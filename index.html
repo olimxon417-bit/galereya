@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Pinora</title>
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <script>
+    // Birinchi chizishdan oldin: sahifa "miltillab" ko'rinib qolmasin. Har tab sessiyasida bir marta.
+    try { if (!sessionStorage.getItem("pinora:intro") || /[?&]intro\b/.test(location.search)) document.documentElement.classList.add("intro"); }
+    catch { document.documentElement.classList.add("intro"); }
+  </script>
+  <link rel="stylesheet" href="intro.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="pins.js" defer></script>
+  <script src="store.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" hidden><symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol><symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 9v5M12 17h.01"/></symbol><symbol id="i-note" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM8 11h8M8 15h6"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11m-5-4 5 5 5-5M4 20h16"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 16V5m-5 4 5-5 5 5M4 20h16"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20S3 15 3 8.800A4.800 4.800 0 0 1 12 6.500a4.800 4.800 0 0 1 9 2.300C21 15 12 20 12 20z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol><symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></symbol><symbol id="i-video" viewBox="0 0 24 24"><path d="M3 6h12v12H3zM15 10l6-3v10l-6-3"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol><symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16zM14 6l4 4"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol><symbol id="i-mark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol></svg>
+  <div id="intro" role="img" aria-label="Pinora">
+    <div class="i-glow"></div>
+    <div class="i-stage">
+      <svg class="i-mark" viewBox="103 77 120 104" aria-hidden="true">
+        <clipPath id="i-eye"><path d="M132 159Q163 124 194 159Q163 195 132 159Z"/></clipPath>
+        <g clip-path="url(#i-eye)"><path class="i-iris" d="M140.2 151C149 170.5 177 170.5 185.8 151Q163 132 140.2 151Z"/></g>
+        <g class="i-lines">
+          <path class="d-eye" data-i="0" pathLength="1" d="M132 159Q163 124 194 159"/><path class="d-eye" data-i="0" pathLength="1" d="M132 159Q163 195 194 159"/>
+          <path class="d-arc" data-i="0" pathLength="1" d="M140.2 144.7L140 140A23 23 0 0 1 163 117"/><path class="d-arc" data-i="0" pathLength="1" d="M185.8 144.7L186 140A23 23 0 0 0 163 117"/>
+          <path class="d-ray" data-i="0" pathLength="1" d="M140 140.5H107.5"/><path class="d-ray" data-i="0" pathLength="1" d="M186 140.5H218.5"/><path class="d-ray" data-i="1" pathLength="1" d="M146 123.5L130.5 107.5"/><path class="d-ray" data-i="1" pathLength="1" d="M180 123.5L195.5 107.5"/><path class="d-ray" data-i="2" pathLength="1" d="M163 117V81"/>
+        </g>
+      </svg>
+      <div class="i-word" aria-hidden="true"><span>P</span><span>i</span><span>n</span><span>o</span><span>r</span><span>a</span></div>
+    </div>
+  </div>
+  <script src="intro.js"></script>
+  <header>
+    <b class="logo"><img id="brand" src="logo.svg" alt="Pinora" width="38" height="38">Pinora</b>
+    <input id="search" type="search" placeholder="Pinlarni qidirish…">
+    <button id="shuffle" aria-label="Aralashtirish" title="Qayta aralashtirish"><svg class="ic" aria-hidden="true"><use href="#i-shuffle"/></svg></button>
+    <button id="create" class="primary" aria-label="Yaratish"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg><b class="lbl">Yaratish</b></button>
+    <button id="open-settings" aria-label="Sozlamalar"><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg></button>
+    <button id="theme" aria-label="Mavzu"><svg class="ic" aria-hidden="true"><use href="#i-theme"/></svg></button>
+  </header>
+  <nav id="tabs"></nav>
+  <main id="grid"></main>
+  <p id="empty" hidden></p>
+  <div id="sentinel" aria-hidden="true"></div>
+
+  <dialog id="pin">
+    <img id="pin-ambient" class="ambient" alt="" aria-hidden="true">
+    <button class="close" data-close aria-label="Yopish"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="detail">
+      <div class="media"><img id="pin-img" alt=""><video id="pin-video" controls loop playsinline hidden></video></div>
+      <div class="info">
+        <h2 id="pin-title"></h2>
+        <p id="pin-author"></p>
+        <p class="meta"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg> Joylangan: <time id="pin-date"></time></p>
+        <p class="meta" id="pin-spec"></p>
+        <p class="meta warn" id="pin-warn" hidden><svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg> Brauzer bu video formatini ijro eta olmaydi. "Yuklab olish" orqali saqlab, boshqa pleerda oching.</p>
+        <label class="note"><span><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg> Zametka</span><textarea id="pin-note" rows="3" placeholder="Bu rasm haqida zametka yozing…"></textarea></label>
+        <a id="pin-link" download><svg class="ic" aria-hidden="true"><use href="#i-down"/></svg> Yuklab olish</a>
+        <div class="row"><select id="pin-board"></select><button id="pin-save" class="primary"></button></div>
+        <div class="row"><button id="pin-like"></button><button id="pin-delete">O'chirish</button></div>
+        <h3>Izohlar</h3>
+        <ul id="comments"></ul>
+        <form id="comment" class="row"><input name="text" placeholder="Izoh yozing…" required><button>Yuborish</button></form>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="settings">
+    <button class="close" data-close aria-label="Yopish"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="settings">
+      <aside id="s-tabs">
+        <h2><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg> Sozlamalar</h2>
+        <button data-tab="add"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> Rasm qo'shish</button>
+        <button data-tab="manage"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg> Galereya</button>
+        <button data-tab="look"><svg class="ic" aria-hidden="true"><use href="#i-theme"/></svg> Ko'rinish</button>
+        <button data-tab="data"><svg class="ic" aria-hidden="true"><use href="#i-data"/></svg> Ma'lumotlar</button>
+      </aside>
+      <section>
+        <div data-pane="add">
+          <h3>Yangi rasm va videolar qo'shish</h3>
+          <label id="drop" tabindex="0">
+            <input id="files" type="file" accept="image/*,video/*,.mkv,.avi,.mov,.wmv,.flv,.f4v,.3gp,.3g2,.m4v,.mpg,.mpeg,.ogv,.mts,.m2ts,.vob,.asf,.rm,.rmvb,.divx,.webm,.mp4" multiple hidden>
+            <b>Rasm yoki video tanlang</b>
+            <span>Video: MP4, WebM, MOV, MKV, AVI, WMV, FLV, 3GP va boshqalar · yoki bosib tanlang · bir nechta rasm mumkin · Ctrl+V bilan ham qo'yish mumkin</span>
+          </label>
+          <div class="row wrap">
+            <label class="btn"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg> Video yuklash<input id="vfiles" type="file" accept="video/*,.mkv,.avi,.mov,.wmv,.flv,.f4v,.3gp,.3g2,.m4v,.mpg,.mpeg,.ogv,.mts,.m2ts,.vob,.asf,.rm,.rmvb,.divx,.webm,.mp4" multiple hidden></label>
+          </div>
+          <div class="row opts">
+            <input id="add-cat" list="cats" placeholder="Toifa (ixtiyoriy)">
+            <datalist id="cats"></datalist>
+            <select id="add-q">
+              <option value="1600">Siqilgan (tavsiya)</option>
+              <option value="0">Asl holatida</option>
+              
+            </select>
+          </div>
+          <div id="queue"></div>
+          <div class="row">
+            <button id="queue-clear">Tozalash</button>
+            <button id="queue-go" class="primary" disabled>Joylash</button>
+          </div>
+          <progress id="prog" max="1" value="0" hidden></progress>
+        </div>
+
+        <div data-pane="manage" hidden>
+          <h3>Galereya boshqaruvi</h3>
+          <div class="row">
+            <input id="m-search" type="search" placeholder="Qidirish…">
+            <select id="m-filter">
+              <option value="all">Barchasi</option>
+              <option value="mine">Men qo'shganlar</option>
+              <option value="seed">Standart</option>
+            </select>
+          </div>
+          <div class="row bulk">
+            <button id="m-all">Hammasini tanlash</button>
+            <button id="m-del">Tanlanganlarni o'chirish</button>
+            <span id="m-count"></span>
+          </div>
+          <div id="manage-grid"></div>
+        </div>
+
+        <div data-pane="edit" hidden>
+          <div class="row"><button id="e-back"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg> Galereya</button><button id="e-delete" class="danger">Pinni o'chirish</button></div>
+          <div class="e-head">
+            <div id="e-media"></div>
+            <div>
+              <label class="field">Sarlavha<input id="e-title"></label>
+              <label class="field">Toifa<input id="e-cat" list="cats"></label>
+              <small id="e-date" class="muted"></small>
+            </div>
+          </div>
+          <label class="field"><span><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg> Zametka</span><textarea id="e-note" rows="4" placeholder="Zametka yozing… (avtomatik saqlanadi)"></textarea></label>
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> Izohlar <span id="e-ccount" class="muted"></span></h3>
+          <ul id="e-comments"></ul>
+          <form id="e-form" class="row"><input name="text" placeholder="Yangi izoh…" required><button class="primary">Qo'shish</button></form>
+          <div class="row"><button id="e-clear" class="danger">Barcha izohlarni o'chirish</button></div>
+        </div>
+
+        <div data-pane="look" hidden>
+          <h3>Ko'rinish</h3>
+          <label class="field">Mavzu
+            <select id="o-theme"><option value="auto">Avtomatik</option><option value="light">Yorug'</option><option value="dark">Qorong'i</option></select>
+          </label>
+          <label class="field">Asosiy rang
+            <div id="o-accent" class="swatches"></div>
+          </label>
+          <label class="field">Ustunlar soni: <b id="o-cols-v"></b>
+            <input id="o-cols" type="range" min="2" max="8" step="1">
+          </label>
+        </div>
+
+        <div data-pane="data" hidden>
+          <h3>Ma'lumotlar</h3>
+          <p id="devices"></p>
+          <p id="usage" class="muted"></p>
+          <div class="row wrap">
+            <button id="d-export"><svg class="ic" aria-hidden="true"><use href="#i-down"/></svg> Zaxira nusxa (JSON)</button>
+            <label class="btn"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg> Tiklash<input id="d-import" type="file" accept="application/json" hidden></label>
+          </div>
+          <div class="row wrap">
+            <button id="d-restore">Standart rasmlarni qaytarish</button>
+            <button id="d-wipe" class="danger">Mening rasmlarimni o'chirish</button>
+            <button id="d-reset" class="danger">Hammasini asl holatga</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <div id="net" role="status" hidden>Aloqa yo'q. O'zgarishlar ulanganda yuboriladi.</div>
+</body>
+</html>
